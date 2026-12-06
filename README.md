@@ -1,7 +1,8 @@
 # macss-object-oriented-programming
 UChicago MACSS object-oriented programming-based project to model voting behaviors
 
-simulate.py: skeleton code for the simulator.  You will modify this
-  file and only this file.  Do not add any new files.
+This project was completed as part of my coursework in MACS 30121: Accelerated Python Programming with Social Science Applications.
+
+simulate.py: a collection of different classes of objects (voters, precincts, and voting booths), used to simulate a voting process. 
 
 README.txt: this file
